@@ -1,0 +1,144 @@
+:root {
+    --bg: #121417;
+    --surface: #1b1e23;
+    --border: #2c3038;
+    --placeholder: #2a2e35;
+    --text: #f2f1ee;
+    --text-muted: #a3a6ad;
+    --accent: #ff8a3d;
+}
+
+
+body {
+    background-color: var(--bg);
+}
+
+
+.bg-body-tertiary {
+    background-color: var(--surface) !important;
+}
+
+nav a img{
+    margin-right: 10px;
+}
+
+.navbar a {
+    color: var(--text) !important;
+    font-weight: bold;
+}
+
+#logo {
+    width: 50px;
+    height: auto;
+}
+
+
+.sectionTitle {
+    color: var(--text);
+    font-weight: bold;
+}
+
+.myCardAlbum {
+    border: 1px solid var(--border);
+}
+
+.card-img-top {
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}
+
+.cardBody {
+    background-color: var(--bg);
+}
+
+.cardBody h5 {
+    color: var(--text);
+}
+
+.cardBody p {
+    color: var(--text-muted);
+}
+
+.cardInfo .badge {
+    background-color: var(--placeholder);
+    color: var(--text);
+    font-weight: 500;
+}
+
+.cardInfo span:last-child {
+    color: var(--text-muted);
+    font-size: 0.85rem;
+}
+
+
+.infoSongs h2 {
+    color: var(--text);
+    font-weight: bold;
+}
+
+.infoSongs .badge {
+    background-color: var(--placeholder) !important;
+    color: var(--text-muted);
+}
+
+
+.infoSongs p {
+    color: var(--text-muted);
+}
+
+.albumLabel {
+    color: var(--accent) !important;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 0.8rem;
+}
+
+.trackTime { 
+    color: var(--text-muted); 
+}
+
+#infoAlbum {
+    margin-bottom: 15px;
+}
+
+.infoSongs ol {
+    margin-bottom: 20px;
+}
+
+.infoSongs .btn {
+    background-color: var(--accent);
+    color: var(--bg);
+    font-weight: bold;
+    border: none;
+}
+
+.infoSongs .btn:hover {
+    background-color: #ff9a57;
+    color: var(--bg);
+}
+
+footer {
+    background-color: var(--surface);
+    border-top: 1px solid var(--border);
+    color: var(--text-muted);
+}
+
+footer h5,
+footer h6 {
+    color: var(--text);
+}
+
+footer a {
+    color: var(--text-muted);
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: var(--accent);
+}
+
+.footerCopy {
+    font-size: 0.85rem;
+    border-top: 1px solid var(--border);
+    padding-top: 1rem;
+}

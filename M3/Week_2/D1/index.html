@@ -1,91 +1,272 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="it">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Le mie card</title>
+    <title>Album di Giuseppe</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
-
+    <link rel="stylesheet" href="./style.css">
 </head>
 <body>
 
     <header>
-        <nav class="navbar navbar-expand-lg container-fluid bg-body-tertiary p-3">
-            <a class="navbar-brand" href="#">My Page</a>
-            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-            <span class="navbar-toggler-icon"></span>
-            </button>
-            <div class="collapse navbar-collapse" id="navbarSupportedContent">
-            <ul class="navbar-nav me-auto mb-2 mb-lg-0">
-                <li class="nav-item">
-                <a class="nav-link active" aria-current="page" href="#">Home</a>
-                </li>
-                <li class="nav-item">
-                <a class="nav-link" href="#card">Card</a>
-                </li>
-                <li class="nav-item">
-                <a class="nav-link" href="#card">Card</a>
-                </li>
-                <li class="nav-item">
-                <a class="nav-link disabled" aria-disabled="true">Disabled</a>
-                </li>
-            </ul>
-            <form class="d-flex" role="search">
-                <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
-                <button class="btn btn-outline-success" type="submit">Search</button>
-            </form>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary p-3" data-bs-theme="dark">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">
+                    <img src="./assets/vinyl.png" alt="Album di Giuseppe" id="logo">Album di Giuseppe</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarNav">
+                    <ul class="navbar-nav">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="#myAlbum">I miei album</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#preferedAlbum">Album preferito</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contact">Contatti</a>
+                        </li>
+                    </ul>
+                </div>
             </div>
         </nav>
     </header>
 
     <main>
-        <section id="cards">
-            <div class="row">
-                <div class="card col-6 col-md-4 col-lg-3" >
-                    <img src="..." class="card-img-top" alt="...">
-                    <div class="card-body">
-                        <h2 class="card-title">Card title</h2>
-                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
-                        <a href="#" class="btn btn-primary">Go somewhere</a>
+        <section id="myAlbum" class="container py-5">
+            <div class="d-flex align-items-center mb-4 sectionTitle">
+                <h3 class="mb-0">I miei album</h3>
+            </div>
+            <div class="row g-4">
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="card h-100 myCardAlbum">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/c/ce/Chris_brown.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" class="card-img-top"
+                            alt="Chris Brown">
+                        <div class="card-body d-flex flex-column cardBody">
+                            <h5 class="card-title">Chris Brown</h5>
+                            <p class="card-text">Chris Brown</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto pt-2 cardInfo">
+                                <span class="badge rounded-pill">R&B</span>
+                                <span>59 min</span>
+                            </div>
+                        </div>
                     </div>
                 </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="card h-100 myCardAlbum">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/8/8b/Chrisexclusive.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" class="card-img-top"
+                            alt="Exclusive">
+                        <div class="card-body d-flex flex-column cardBody">
+                            <h5 class="card-title">Exclusive</h5>
+                            <p class="card-text">Chris Brown</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto pt-2 cardInfo">
+                                <span class="badge rounded-pill">R&B</span>
+                                <span>53 min</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="card h-100 myCardAlbum">
+                        <img src="https://upload.wikimedia.org/wikipedia/en/a/a4/Royalty_Chris_Brown.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled" class="card-img-top"
+                            alt="Royalty">
+                        <div class="card-body d-flex flex-column cardBody">
+                            <h5 class="card-title">Royalty</h5>
+                            <p class="card-text">Chris Brown</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto pt-2 cardInfo">
+                                <span class="badge rounded-pill">R&B</span>
+                                <span>51 min</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="card h-100 myCardAlbum">
+                        <img src="https://store.sonymusic.it/cdn/shop/files/8466351_2007-mlib_1500x1500_300dpi_RGB_100Q.jpg?v=1777304985&width=800" class="card-img-top"
+                            alt="Off the Wall">
+                        <div class="card-body d-flex flex-column cardBody">
+                            <h5 class="card-title">Off the Wall</h5>
+                            <p class="card-text">Michael Jackson</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto pt-2 cardInfo">
+                                <span class="badge rounded-pill">Disco / Funk</span>
+                                <span>42 min</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="card h-100 myCardAlbum">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSEaeShX5u0GlcZ4grpJ04VHgXfT7WTQdSxzvBZRJGgTg&s=10" class="card-img-top"
+                            alt="Thriller">
+                        <div class="card-body d-flex flex-column cardBody">
+                            <h5 class="card-title">Thriller</h5>
+                            <p class="card-text">Michael Jackson</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto pt-2 cardInfo">
+                                <span class="badge rounded-pill">Pop</span>
+                                <span>42 min</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="card h-100 myCardAlbum">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbsImJabQrQghswNF9VBKvfTqaBt_ESa6wY4GBIV4xZA&s=10" class="card-img-top"
+                            alt="Bad">
+                        <div class="card-body d-flex flex-column cardBody">
+                            <h5 class="card-title">Bad</h5>
+                            <p class="card-text">Michael Jackson</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto pt-2 cardInfo">
+                                <span class="badge rounded-pill">Pop</span>
+                                <span>48 min</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="card h-100 myCardAlbum">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1VKnnoWapJM5W81cgOv5pXNT15ICmmwIZhlmDbcQYVw&s=10" class="card-img-top"
+                            alt="Starboy">
+                        <div class="card-body d-flex flex-column cardBody">
+                            <h5 class="card-title">Starboy</h5>
+                            <p class="card-text">The Weeknd</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto pt-2 cardInfo">
+                                <span class="badge rounded-pill">R&B / Pop</span>
+                                <span>69 min</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <div class="card h-100 myCardAlbum">
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRPENIUu6cEXfuK-b5eXWJH2ORcQTV45nDESmF0RukXAA&s=10" class="card-img-top"
+                            alt="After Hours">
+                        <div class="card-body d-flex flex-column cardBody">
+                            <h5 class="card-title">After Hours</h5>
+                            <p class="card-text">The Weeknd</p>
+                            <div class="d-flex justify-content-between align-items-center mt-auto pt-2 cardInfo">
+                                <span class="badge rounded-pill">Synth-pop / R&B</span>
+                                <span>56 min</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
 
-                <div class="card col-6 col-md-4 col-lg-3">
-                    <img src="..." class="card-img-top" alt="...">
-                    <div class="card-body">
-                        <h2 class="card-title">Card title</h2>
-                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
-                        <a href="#" class="btn btn-primary">Go somewhere</a>
+        <section id="preferedAlbum" class="container py-5">
+            <div class="d-flex align-items-center mb-4 sectionTitle">
+                <h3 class="mb-0">Album preferito</h3>
+            </div>
+            <div class="row g-5">
+                <div class="col-md-5">
+                    <img class="img-fluid rounded" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStntGtynccHuBrw7Nc9M67oQcE6EP6-EvukuxhiUi2yA&s=10" alt="F.A.M.E">
+                </div>
+                <div class="col-md-7">
+                    <div class="infoSongs">
+                        <p class="albumLabel">F.A.M.E. · 2011</p>
+                        <h2>F.A.M.E.</h2>
+                        <p>Chris Brown</p>
+                        <div id="infoAlbum" class="d-flex flex-wrap gap-2">
+                            <span class="badge rounded-pill">R&B, hip-hop e pop</span>
+                            <span class="badge rounded-pill">13 tracce</span>
+                            <span class="badge rounded-pill">53:53</span>   
+                        </div>
+                        <p>il significato di F.A.M.E., Forgiving All My Enemies
+                        </p>
+                        <ol class="list-group list-group-numbered mt-3" data-bs-theme="dark">
+                            <li class="list-group-item d-flex justify-content-between">
+                                <span class="ms-2 me-auto">Deuces (feat. Tyga & Kevin McCall)</span>
+                                <span class="trackTime">4:36</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between">
+                                <span class="ms-2 me-auto">Up 2 You</span>
+                                <span class="trackTime">4:07</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between">
+                                <span class="ms-2 me-auto">No BS (feat. Kevin McCall)</span>
+                                <span class="trackTime">4:07</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between">
+                                <span class="ms-2 me-auto">Look at Me Now (feat. Lil Wayne & Busta Rhymes)</span>
+                                <span class="trackTime">3:42</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between">
+                                <span class="ms-2 me-auto">She Ain't You</span>
+                                <span class="trackTime">4:08</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between">
+                                <span class="ms-2 me-auto">Say It with Me</span>
+                                <span class="trackTime">3:01</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between">
+                                <span class="ms-2 me-auto">Yeah 3x</span>
+                                <span class="trackTime">4:01</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between">
+                                <span class="ms-2 me-auto">Next to You (feat. Justin Bieber)</span>
+                                <span class="trackTime">4:25</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between">
+                                <span class="ms-2 me-auto">All Back</span>
+                                <span class="trackTime">4:26</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between">
+                                <span class="ms-2 me-auto">Wet the Bed (feat. Ludacris)</span>
+                                <span class="trackTime">4:26</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between">
+                                <span class="ms-2 me-auto">Oh My Love</span>
+                                <span class="trackTime">4:44</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between">
+                                <span class="ms-2 me-auto">Should've Kissed You</span>
+                                <span class="trackTime">4:24</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between">
+                                <span class="ms-2 me-auto">Beautiful People (feat. Benny Benassi)</span>
+                                <span class="trackTime">3:46</span>
+                            </li>
+                        </ol>
+                        <button type="button" class="btn col-12 col-md-3">Ascolta Album</button>
                     </div>
                 </div>
-
-                <div class="card col-6 col-md-4 col-lg-3">
-                    <img src="..." class="card-img-top" alt="...">
-                    <div class="card-body">
-                        <h2 class="card-title">Card title</h2>
-                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
-                        <a href="#" class="btn btn-primary">Go somewhere</a>
-                    </div>
-                </div>
-
-                <div class="card col-6 col-md-4 col-lg-3">
-                    <img src="..." class="card-img-top" alt="...">
-                    <div class="card-body">
-                        <h2 class="card-title">Card title</h2>
-                        <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s content.</p>
-                        <a href="#" class="btn btn-primary">Go somewhere</a>
-                    </div>
-                </div>
-            </div>    
+            </div>
         </section>
     </main>
 
-    <footer></footer>
-
+    <footer id="contact" class="py-5 mt-5">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-12 col-md-6">
+                    <div class="d-flex align-items-center gap-2 mb-2">
+                        <img src="./assets/vinyl.png" alt="" width="32">
+                        <h5 class="mb-0 fw-bold">Album di Giuseppe</h5>
+                    </div>
+                    <p class="mb-0">La mia raccolta di album preferiti.</p>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h6 class="fw-bold">Sezioni</h6>
+                    <ul class="list-unstyled mb-0">
+                        <li><a href="#myAlbum">I miei album</a></li>
+                        <li><a href="#preferedAlbum">Album preferito</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-3">
+                    <h6 class="fw-bold">Contatti</h6>
+                    <ul class="list-unstyled mb-0">
+                        <li><a href="mailto:esempio@email.it">albumgiuse@gmail.com</a></li>
+                        <li><a href="#">InstagramGiuse</a></li>
+                    </ul>
+                </div>
+            </div>
+            <p class="footerCopy mt-4 mb-0">© 2026 Album di Giuseppe</p>
+        </div>
+    </footer>
     
 
-    
-    <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.min.js" integrity="sha384-89aa4glufciPv46aKltztWQEmk+Tu9W2RhzXr6VcnUUEub7F8+06RcL2RYLCOHUq" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
 </body>
 </html>
