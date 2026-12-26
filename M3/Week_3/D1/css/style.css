@@ -1,0 +1,284 @@
+:root {
+    --text: black;
+    --bgJumbo: rgb(112, 56, 255);
+    --bordB: rgb(230, 230, 230);
+}
+
+.navBarList li a {
+    color: var(--text);
+    font-size: 1.1rem
+}
+
+#navbar {
+    background-color: white;
+}
+
+#notification {
+    position: relative;
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background-color: rgb(241, 241, 245);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#notification ion-icon {
+    font-size: 20px;
+    color: gray;
+}
+
+#notification span {
+    position: absolute;
+    top: 2px;
+    right: 2px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background-color: var(--bgJumbo);
+    border: 2px solid white;
+}
+
+#accountLogo {
+    position: relative;
+    display: inline-block;
+}
+
+#accountLogo span {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    background-color: rgb(75, 194, 75);
+    border: 2px solid white;
+}
+
+.accountMenu {
+    min-width: 260px;
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+    padding: 0.5rem 0;
+}
+
+.accountMenu small {
+    color: gray;
+}
+
+.accountMenu .dropdown-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 0.6rem 1rem;
+}
+
+.accountMenu .dropdown-item ion-icon {
+    font-size: 18px;
+}
+
+#hero {
+    background-color: var(--bgJumbo);
+}
+
+#hero p {
+    color: rgb(226, 226, 226);
+    font-size: 1.3rem;
+}
+
+#hero h1 {
+    color: white;
+    font-size: 3rem;
+}
+
+#heroBand {
+    background-color: white;
+    border-bottom: 2px solid var(--bordB);
+
+}
+
+.iconsContainer {
+    background-color: rgb(255, 231, 196);
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.iconsContainer ion-icon {
+    font-size: 24px;
+    color: rgb(160, 99, 59);
+}
+
+.iconsText {
+    padding-left: 15px;
+}
+
+.iconsText p {
+    margin: 0;
+}
+
+.iconsText p:first-child {
+    font-weight: bold;
+}
+
+.iconsText p:last-child {
+    font-size: 0.9rem;
+    color: gray;
+}
+
+body {
+    background-color: rgb(248, 245, 245);
+}
+
+
+.courseCard {
+    border: none;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.courseCard ion-icon {
+    vertical-align: middle;
+}
+
+.courseMeta {
+    font-size: 0.9rem;
+    color: gray;
+}
+
+.levelBars {
+    display: inline-flex;
+    align-items: flex-end;
+    gap: 2px;
+    height: 12px;
+    vertical-align: middle;
+}
+
+.levelBars span {
+    width: 3px;
+    border-radius: 1px;
+    background-color: rgb(218, 216, 235);
+}
+
+.levelBars span:nth-child(1) { height: 5px; }
+.levelBars span:nth-child(2) { height: 8px; }
+.levelBars span:nth-child(3) { height: 12px; }
+
+.level-1 span:nth-child(-n+1),
+.level-2 span:nth-child(-n+2),
+.level-3 span {
+    background-color: rgb(117, 79, 254);
+}
+
+.courseRating ion-icon {
+    color: rgb(245, 158, 11);
+    font-size: 0.9rem;
+}
+
+.ratingValue {
+    color: rgb(245, 158, 11);
+    font-size: 0.9rem;
+}
+
+.ratingCount {
+    color: gray;
+    font-size: 0.8rem;
+}
+
+.coursePrice {
+    font-weight: bold;
+}
+
+.coursePrice del {
+    color: gray;
+    font-weight: normal;
+    font-size: 0.85rem;
+}
+
+.card-footer {
+    background-color: white;
+    font-size: 0.9rem;
+    color: gray;
+}
+
+.carouselArrow {
+    position: absolute;
+    top: 50%;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    border: 1px solid rgb(230, 230, 230);
+    background-color: white;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: gray;
+    z-index: 2;
+}
+
+.arrowPrev {
+    left: 0;
+    transform: translate(-50%, -50%);
+}
+
+.arrowNext {
+    right: 0;
+    transform: translate(50%, -50%);
+}
+
+@media screen and (min-width: 992px) {
+    .arrowPrev {
+        transform: translate(-150%, -50%);
+    }
+
+    .arrowNext {
+        transform: translate(150%, -50%);
+    }
+}
+
+footer {
+    margin-top: 7rem;
+}
+
+.footerLine {
+    border-top: 1px solid rgb(226, 226, 230);
+    color: rgb(100, 116, 139);
+}
+
+.footerLine a {
+    color: rgb(100, 116, 139);
+    text-decoration: none;
+}
+
+.footerLine {
+    border-top: 1px solid rgb(226, 226, 230);
+    color: rgb(100, 116, 139);
+}
+
+.footerLine a {
+    color: rgb(100, 116, 139);
+    text-decoration: none;
+}
+
+.card-footer :nth-child(3) {
+    transition: background-color 1s linear;
+}
+
+.card-footer :nth-child(3):hover {
+    background-color: grey;
+}
+
+.courseCard {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.courseCard:hover {
+    transform: scale(1.03);
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.12);
+}

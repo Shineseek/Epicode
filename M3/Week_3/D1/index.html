@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mockup Copy Site</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg bg-body-tertiary p-4" id="navbar">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">
+                    <img src="./assets/logo.svg" alt="Logo" width="40" height="auto">
+                </a>
+                <div class="ms-auto me-2 me-lg-0 order-lg-last d-flex gap-3 align-items-center" id="accounts">
+                
+                    <div id="notification">
+                        <ion-icon name="notifications-outline"></ion-icon>
+                        <span></span>
+                    </div>
+                
+                    <div class="dropdown">
+                        <a href="#" id="accountLogo" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Menu account">
+                            <img src="./assets/avatar-1.jpg" alt="" class="rounded-circle" width="45" height="45">
+                            <span></span>
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-end accountMenu">
+                            <li class="d-flex align-items-center gap-3 px-3 py-2">
+                                <img src="./assets/avatar-1.jpg" alt="" class="rounded-circle" width="45" height="45">
+                                <div>
+                                    <strong class="d-block">Annette Black</strong>
+                                    <small>annette@geeksui.com</small>
+                                </div>
+                            </li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#"><ion-icon name="person-outline"></ion-icon> Profile</a></li>
+                            <li><a class="dropdown-item" href="#"><ion-icon name="star-outline"></ion-icon> Subscription</a></li>
+                            <li><a class="dropdown-item" href="#"><ion-icon name="settings-outline"></ion-icon> Settings</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#"><ion-icon name="power-outline"></ion-icon> Sign Out</a></li>
+                        </ul>
+                    </div>
+                
+                </div>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+                    aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0 navBarList">
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                Browse
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#RecommendSection">Recommended to you</a></li>
+                                <li><a class="dropdown-item" href="#">Most Popular</a></li>
+                                <li><a class="dropdown-item" href="#">Trending</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                Landings
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Action</a></li>
+                                <li><a class="dropdown-item" href="#">Another action</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item" href="#">Something else here</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                Pages
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Action</a></li>
+                                <li><a class="dropdown-item" href="#">Another action</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item" href="#">Something else here</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                aria-expanded="false">
+                                Accounts
+                            </a>
+                            <ul class="dropdown-menu">
+                                <li><a class="dropdown-item" href="#">Action</a></li>
+                                <li><a class="dropdown-item" href="#">Another action</a></li>
+                                <li>
+                                    <hr class="dropdown-divider">
+                                </li>
+                                <li><a class="dropdown-item" href="#">Something else here</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <div id="hero">
+            <div class="container">
+                <div class="row align-items-center">
+                    <div class="col-12 col-md-6 py-5">
+                        <h1 class="fw-bold">Welcome Web Students!</h1>
+                        <p class="fs-4">Hand-picked instructor and expertly crafted courses, designed for the modern students and entrepreneur</p>
+                        <div class="d-flex gap-2 mt-4">
+                            <a href="" class="btn btn-success btn-lg">Browse Courses</a>
+                            <a href="" class="btn btn-light btn-lg">Are You Instructor?</a>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 align-self-end text-center">
+                        <img src="./assets/hero-img.png" alt="heroImage" class="img-fluid">
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div id="heroBand" class="py-3">
+            <div class="container">
+                <div class="row g-3">
+                    <div class="col-12 col-md-4 d-flex align-items-center">
+                        <div class="iconsContainer">
+                            <ion-icon name="videocam-outline"></ion-icon>
+                        </div>
+                        <div class="iconsText">
+                            <p>30,000 online courses</p>
+                            <p>Enjoy a variety of fresh topics</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-4 d-flex align-items-center">
+                        <div class="iconsContainer">
+                            <ion-icon name="people-outline"></ion-icon>
+                        </div>
+                        <div class="iconsText">
+                            <p>Expert instruction</p>
+                            <p>Find the right instructor for you</p>
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-4 d-flex align-items-center">
+                        <div class="iconsContainer">
+                            <ion-icon name="time-outline"></ion-icon>
+                        </div>
+                        <div class="iconsText">
+                            <p>Lifetime access</p>
+                            <p>Learn on your schedule</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <section id="RecommendSection" class="container py-5">
+            <div class="d-flex align-items-center mb-4 titleSections">
+                <h4 class="mb-0">Recommended to you</h4>
+            </div>
+            <div class="position-relative">
+                <button class="carouselArrow arrowPrev" aria-label="Precedente">
+                    <ion-icon name="chevron-back-outline"></ion-icon>
+                </button>
+                <div class="row g-4">
+                    <div class="col-6 col-md-4 col-lg-3">
+                        <div class="card h-100 courseCard">
+                            <img src="./assets/course-graphql.jpg" class="card-img-top" alt="Corso GraphQL">
+                            <div class="card-body">
+                                <h5 class="card-title">GraphQL: introduction to graphQL for beginners</h5>
+                        
+                                <div class="d-flex align-items-center gap-3 courseMeta">
+                                    <span><ion-icon name="time-outline"></ion-icon> 2h 40m</span>
+                                    <span class="levelBars level-3" aria-hidden="true">
+                                        <span></span><span></span><span></span>
+                                    </span> Advance
+                                </div>
+                        
+                                <div class="d-flex align-items-center gap-1 my-2 courseRating">
+                                    <ion-icon name="star"></ion-icon>
+                                    <ion-icon name="star"></ion-icon>
+                                    <ion-icon name="star-half"></ion-icon>
+                                    <ion-icon name="star-outline"></ion-icon>
+                                    <ion-icon name="star-outline"></ion-icon>
+                                    <span class="ratingValue ms-1">2.5</span>
+                                    <span class="ratingCount">(1,500)</span>
+                                </div>
+                        
+                                <p class="coursePrice mb-0">$500 <del>$600</del></p>
+                            </div>
+                            <div class="card-footer d-flex align-items-center gap-2">
+                                <img src="./assets/avatar-5.jpg" alt="" class="rounded-circle" width="28" height="28">
+                                <span class="me-auto">Brooklyn Simmons</span>
+                                <ion-icon name="bookmark-outline"></ion-icon>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-3">
+                        <div class="card h-100 courseCard">
+                            <img src="./assets/course-javascript.jpg" class="card-img-top" alt="Corso JavaScript">
+                            <div class="card-body">
+                                <h5 class="card-title">A Complete Beginner's Guide to JavaScript</h5>
+                        
+                                <div class="d-flex align-items-center gap-3 courseMeta">
+                                    <span><ion-icon name="time-outline"></ion-icon> 4h 10m</span>
+                                    <span class="levelBars level-3" aria-hidden="true">
+                                        <span></span><span></span><span></span>
+                                    </span> Advance
+                                </div>
+                        
+                                <div class="d-flex align-items-center gap-1 my-2 courseRating">
+                                    <ion-icon name="star"></ion-icon>
+                                    <ion-icon name="star"></ion-icon>
+                                    <ion-icon name="star"></ion-icon>
+                                    <ion-icon name="star-half"></ion-icon>
+                                    <ion-icon name="star-outline"></ion-icon>
+                                    <span class="ratingValue ms-1">3.5</span>
+                                    <span class="ratingCount">(7,500)</span>
+                                </div>
+                        
+                                <p class="coursePrice mb-0">$700 <del>$850</del></p>
+                            </div>
+                            <div class="card-footer d-flex align-items-center gap-2">
+                                <img src="./assets/avatar-1.jpg" alt="" class="rounded-circle" width="28" height="28">
+                                <span class="me-auto">Jenny Wilson</span>
+                                <ion-icon name="bookmark-outline"></ion-icon>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-3 d-none d-md-block">
+                        <div class="card h-100 courseCard">
+                            <img src="./assets/course-node.jpg" class="card-img-top" alt="Corso node">
+                            <div class="card-body">
+                                <h5 class="card-title">Beginning Node.js, Express & MongoDB Development</h5>
+                        
+                                <div class="d-flex align-items-center gap-3 courseMeta">
+                                    <span><ion-icon name="time-outline"></ion-icon> 2h 00m</span>
+                                    <span class="levelBars level-2" aria-hidden="true">
+                                        <span></span><span></span><span></span>
+                                    </span> Intermediate
+                                </div>
+                        
+                                <div class="d-flex align-items-center gap-1 my-2 courseRating">
+                                    <ion-icon name="star"></ion-icon>
+                                    <ion-icon name="star"></ion-icon>
+                                    <ion-icon name="star"></ion-icon>
+                                    <ion-icon name="star"></ion-icon>
+                                    <ion-icon name="star-outline"></ion-icon>
+                                    <span class="ratingValue ms-1">4.0</span>
+                                    <span class="ratingCount">(15,700)</span>
+                                </div>
+                        
+                                <p class="coursePrice mb-0">$800 <del>$950</del></p>
+                            </div>
+                            <div class="card-footer d-flex align-items-center gap-2">
+                                <img src="./assets/avatar-3.jpg" alt="" class="rounded-circle" width="28" height="28">
+                                <span class="me-auto">Sina Ray</span>
+                                <ion-icon name="bookmark-outline"></ion-icon>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-3 d-none d-lg-block">
+                        <div class="card h-100 courseCard">
+                            <img src="./assets/course-laravel.jpg" class="card-img-top" alt="Corso laravel">
+                            <div class="card-body">
+                                <h5 class="card-title">Laravel: The ultimate Beginner's Guide to learn</h5>
+                        
+                                <div class="d-flex align-items-center gap-3 courseMeta">
+                                    <span><ion-icon name="time-outline"></ion-icon> 1h 00m</span>
+                                    <span class="levelBars level-1" aria-hidden="true">
+                                        <span></span><span></span><span></span>
+                                    </span> Beginner
+                                </div>
+                        
+                                <div class="d-flex align-items-center gap-1 my-2 courseRating">
+                                    <ion-icon name="star"></ion-icon>
+                                    <ion-icon name="star"></ion-icon>
+                                    <ion-icon name="star"></ion-icon>
+                                    <ion-icon name="star"></ion-icon>
+                                    <ion-icon name="star-half"></ion-icon>
+                                    <span class="ratingValue ms-1">4.5</span>
+                                    <span class="ratingCount">(2,500)</span>
+                                </div>
+                        
+                                <p class="coursePrice mb-0">$170 <del>$220</del></p>
+                            </div>
+                            <div class="card-footer d-flex align-items-center gap-2">
+                                <img src="./assets/avatar-7.jpg" alt="" class="rounded-circle" width="28" height="28">
+                                <span class="me-auto">Sobo Rikhan</span>
+                                <ion-icon name="bookmark-outline"></ion-icon>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            <button class="carouselArrow arrowNext" aria-label="Successivo">
+                <ion-icon name="chevron-forward-outline"></ion-icon>
+            </button>    
+            </div>
+        </section>
+        <section id="mostSection" class="container py-5">
+            <div class="d-flex align-items-center mb-4 titleSections">
+                <h4 class="mb-0">Most Popular</h4>
+            </div>
+            <div class="position-relative">
+                <button class="carouselArrow arrowPrev" aria-label="Precedente">
+                    <ion-icon name="chevron-back-outline"></ion-icon>
+                </button>
+                <div class="row g-4">
+                    <div class="col-6 col-md-4 col-lg-3">
+                        <div class="card h-100 courseCard">
+                            <img src="./assets/course-html.jpg" class="card-img-top" alt="Corso html">
+                            <div class="card-body">
+                                <h5 class="card-title">HTML Full Course - Build a Website Tutorial</h5>
+                        
+                                <div class="d-flex align-items-center gap-3 courseMeta">
+                                    <span><ion-icon name="time-outline"></ion-icon> 3h 16m</span>
+                                    <span class="levelBars level-1" aria-hidden="true">
+                                        <span></span><span></span><span></span>
+                                    </span> Beginnner
+                                </div>
+                        
+                                <div class="d-flex align-items-center gap-1 my-2 courseRating">
+                                    <ion-icon name="star"></ion-icon>
+                                    <ion-icon name="star"></ion-icon>
+                                    <ion-icon name="star"></ion-icon>
+                                    <ion-icon name="star-outline"></ion-icon>
+                                    <ion-icon name="star-outline"></ion-icon>
+                                    <span class="ratingValue ms-1">3.0</span>
+                                    <span class="ratingCount">(1,600)</span>
+                                </div>
+                        
+                                <p class="coursePrice mb-0">$550 <del>$700</del></p>
+                            </div>
+                            <div class="card-footer d-flex align-items-center gap-2">
+                                <img src="./assets/avatar-4.jpg" alt="" class="rounded-circle" width="28" height="28">
+                                <span class="me-auto">Miston Wilson</span>
+                                <ion-icon name="bookmark-outline"></ion-icon>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-3">
+                        <div class="card h-100 courseCard">
+                            <img src="./assets/course-javascript.jpg" class="card-img-top" alt="Corso JavaScript">
+                            <div class="card-body">
+                                <h5 class="card-title">A Complete Beginner's Guide to JavaScript</h5>
+                        
+                                <div class="d-flex align-items-center gap-3 courseMeta">
+                                    <span><ion-icon name="time-outline"></ion-icon> 4h 10m</span>
+                                    <span class="levelBars level-3" aria-hidden="true">
+                                        <span></span><span></span><span></span>
+                                    </span> Advance
+                                </div>
+                        
+                                <div class="d-flex align-items-center gap-1 my-2 courseRating">
+                                    <ion-icon name="star"></ion-icon>
+                                    <ion-icon name="star"></ion-icon>
+                                    <ion-icon name="star"></ion-icon>
+                                    <ion-icon name="star-half"></ion-icon>
+                                    <ion-icon name="star-outline"></ion-icon>
+                                    <span class="ratingValue ms-1">3.5</span>
+                                    <span class="ratingCount">(7,500)</span>
+                                </div>
+                        
+                                <p class="coursePrice mb-0">$700 <del>$850</del></p>
+                            </div>
+                            <div class="card-footer d-flex align-items-center gap-2">
+                                <img src="./assets/avatar-1.jpg" alt="" class="rounded-circle" width="28" height="28">
+                                <span class="me-auto">Jenny Wilson</span>
+                                <ion-icon name="bookmark-outline"></ion-icon>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-3 d-none d-md-block">
+                        <div class="card h-100 courseCard">
+                            <img src="./assets/course-node.jpg" class="card-img-top" alt="Corso node">
+                            <div class="card-body">
+                                <h5 class="card-title">Beginning Node.js, Express & MongoDB Development</h5>
+                        
+                                <div class="d-flex align-items-center gap-3 courseMeta">
+                                    <span><ion-icon name="time-outline"></ion-icon> 2h 00m</span>
+                                    <span class="levelBars level-2" aria-hidden="true">
+                                        <span></span><span></span><span></span>
+                                    </span> Intermediate
+                                </div>
+                        
+                                <div class="d-flex align-items-center gap-1 my-2 courseRating">
+                                    <ion-icon name="star"></ion-icon>
+                                    <ion-icon name="star"></ion-icon>
+                                    <ion-icon name="star"></ion-icon>
+                                    <ion-icon name="star"></ion-icon>
+                                    <ion-icon name="star-outline"></ion-icon>
+                                    <span class="ratingValue ms-1">4.0</span>
+                                    <span class="ratingCount">(15,700)</span>
+                                </div>
+                        
+                                <p class="coursePrice mb-0">$800 <del>$950</del></p>
+                            </div>
+                            <div class="card-footer d-flex align-items-center gap-2">
+                                <img src="./assets/avatar-3.jpg" alt="" class="rounded-circle" width="28" height="28">
+                                <span class="me-auto">Sina Ray</span>
+                                <ion-icon name="bookmark-outline"></ion-icon>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-3 d-none d-lg-block">
+                        <div class="card h-100 courseCard">
+                            <img src="./assets/course-react.jpg" class="card-img-top" alt="Corso react">
+                            <div class="card-body">
+                                <h5 class="card-title">How to easily create a website with react</h5>
+                        
+                                <div class="d-flex align-items-center gap-3 courseMeta">
+                                    <span><ion-icon name="time-outline"></ion-icon> 3h 55m</span>
+                                    <span class="levelBars level-3" aria-hidden="true">
+                                        <span></span><span></span><span></span>
+                                    </span> Advance
+                                </div>
+                        
+                                <div class="d-flex align-items-center gap-1 my-2 courseRating">
+                                    <ion-icon name="star"></ion-icon>
+                                    <ion-icon name="star"></ion-icon>
+                                    <ion-icon name="star"></ion-icon>
+                                    <ion-icon name="star"></ion-icon>
+                                    <ion-icon name="star-half"></ion-icon>
+                                    <span class="ratingValue ms-1">4.5</span>
+                                    <span class="ratingCount">(1,500)</span>
+                                </div>
+                        
+                                <p class="coursePrice mb-0">$600 <del>$750</del></p>
+                            </div>
+                            <div class="card-footer d-flex align-items-center gap-2">
+                                <img src="./assets/avatar-2.jpg" alt="" class="rounded-circle" width="28" height="28">
+                                <span class="me-auto">April Noms</span>
+                                <ion-icon name="bookmark-outline"></ion-icon>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            <button class="carouselArrow arrowNext" aria-label="Successivo">
+                <ion-icon name="chevron-forward-outline"></ion-icon>
+            </button>    
+            </div>
+        </section>
+         <section id="trendingSection" class="container py-5">
+            <div class="d-flex align-items-center mb-4 titleSections">
+                <h4 class="mb-0">Trending</h4>
+            </div>
+            <div class="position-relative">
+                <button class="carouselArrow arrowPrev" aria-label="Precedente">
+                    <ion-icon name="chevron-back-outline"></ion-icon>
+                </button>
+                <div class="row g-4">
+                    <div class="col-6 col-md-4 col-lg-3">
+                        <div class="card h-100 courseCard">
+                            <img src="./assets/course-gatsby.jpg" class="card-img-top" alt="Corso Garsby">
+                            <div class="card-body">
+                                <h5 class="card-title">Revolutionize how you</h5>
+                        
+                                <div class="d-flex align-items-center gap-3 courseMeta">
+                                    <span><ion-icon name="time-outline"></ion-icon> 1h 00m</span>
+                                    <span class="levelBars level-1" aria-hidden="true">
+                                        <span></span><span></span><span></span>
+                                    </span> Beginner
+                                </div>
+                        
+                                <div class="d-flex align-items-center gap-1 my-2 courseRating">
+                                    <ion-icon name="star"></ion-icon>
+                                    <ion-icon name="star"></ion-icon>
+                                    <ion-icon name="star"></ion-icon>
+                                    <ion-icon name="star"></ion-icon>
+                                    <ion-icon name="star-half"></ion-icon>
+                                    <span class="ratingValue ms-1">4.5</span>
+                                    <span class="ratingCount">(2,500)</span>
+                                </div>
+                        
+                                <p class="coursePrice mb-0">$170 <del>$220</del></p>
+                            </div>
+                            <div class="card-footer d-flex align-items-center gap-2">
+                                <img src="./assets/avatar-7.jpg" alt="" class="rounded-circle" width="28" height="28">
+                                <span class="me-auto">Sobo Rikhan</span>
+                                <ion-icon name="bookmark-outline"></ion-icon>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-3">
+                        <div class="card h-100 courseCard">
+                            <img src="./assets/course-html.jpg" class="card-img-top" alt="Corso html">
+                            <div class="card-body">
+                                <h5 class="card-title">HTML Full Course - Build a Website Tutorial</h5>
+                        
+                                <div class="d-flex align-items-center gap-3 courseMeta">
+                                    <span><ion-icon name="time-outline"></ion-icon> 3h 16m</span>
+                                    <span class="levelBars level-1" aria-hidden="true">
+                                        <span></span><span></span><span></span>
+                                    </span> Beginnner
+                                </div>
+                        
+                                <div class="d-flex align-items-center gap-1 my-2 courseRating">
+                                    <ion-icon name="star"></ion-icon>
+                                    <ion-icon name="star"></ion-icon>
+                                    <ion-icon name="star"></ion-icon>
+                                    <ion-icon name="star-outline"></ion-icon>
+                                    <ion-icon name="star-outline"></ion-icon>
+                                    <span class="ratingValue ms-1">3.0</span>
+                                    <span class="ratingCount">(1,600)</span>
+                                </div>
+                        
+                                <p class="coursePrice mb-0">$550 <del>$700</del></p>
+                            </div>
+                            <div class="card-footer d-flex align-items-center gap-2">
+                                <img src="./assets/avatar-4.jpg" alt="" class="rounded-circle" width="28" height="28">
+                                <span class="me-auto">Miston Wilson</span>
+                                <ion-icon name="bookmark-outline"></ion-icon>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-3 d-none d-md-block">
+                        <div class="card h-100 courseCard">
+                            <img src="./assets/course-node.jpg" class="card-img-top" alt="Corso node">
+                            <div class="card-body">
+                                <h5 class="card-title">Beginning Node.js, Express & MongoDB Development</h5>
+                        
+                                <div class="d-flex align-items-center gap-3 courseMeta">
+                                    <span><ion-icon name="time-outline"></ion-icon> 2h 00m</span>
+                                    <span class="levelBars level-2" aria-hidden="true">
+                                        <span></span><span></span><span></span>
+                                    </span> Intermediate
+                                </div>
+                        
+                                <div class="d-flex align-items-center gap-1 my-2 courseRating">
+                                    <ion-icon name="star"></ion-icon>
+                                    <ion-icon name="star"></ion-icon>
+                                    <ion-icon name="star"></ion-icon>
+                                    <ion-icon name="star"></ion-icon>
+                                    <ion-icon name="star-outline"></ion-icon>
+                                    <span class="ratingValue ms-1">4.0</span>
+                                    <span class="ratingCount">(15,700)</span>
+                                </div>
+                        
+                                <p class="coursePrice mb-0">$800 <del>$950</del></p>
+                            </div>
+                            <div class="card-footer d-flex align-items-center gap-2">
+                                <img src="./assets/avatar-3.jpg" alt="" class="rounded-circle" width="28" height="28">
+                                <span class="me-auto">Sina Ray</span>
+                                <ion-icon name="bookmark-outline"></ion-icon>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-6 col-md-4 col-lg-3 d-none d-lg-block">
+                        <div class="card h-100 courseCard">
+                            <img src="./assets/course-laravel.jpg" class="card-img-top" alt="Corso laravel">
+                            <div class="card-body">
+                                <h5 class="card-title">Laravel: The ultimate Beginner's Guide to learn</h5>
+                        
+                                <div class="d-flex align-items-center gap-3 courseMeta">
+                                    <span><ion-icon name="time-outline"></ion-icon> 1h 00m</span>
+                                    <span class="levelBars level-1" aria-hidden="true">
+                                        <span></span><span></span><span></span>
+                                    </span> Beginner
+                                </div>
+                        
+                                <div class="d-flex align-items-center gap-1 my-2 courseRating">
+                                    <ion-icon name="star"></ion-icon>
+                                    <ion-icon name="star"></ion-icon>
+                                    <ion-icon name="star"></ion-icon>
+                                    <ion-icon name="star"></ion-icon>
+                                    <ion-icon name="star-half"></ion-icon>
+                                    <span class="ratingValue ms-1">4.5</span>
+                                    <span class="ratingCount">(2,500)</span>
+                                </div>
+                        
+                                <p class="coursePrice mb-0">$170 <del>$220</del></p>
+                            </div>
+                            <div class="card-footer d-flex align-items-center gap-2">
+                                <img src="./assets/avatar-7.jpg" alt="" class="rounded-circle" width="28" height="28">
+                                <span class="me-auto">Sobo Rikhan</span>
+                                <ion-icon name="bookmark-outline"></ion-icon>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            <button class="carouselArrow arrowNext" aria-label="Successivo">
+                <ion-icon name="chevron-forward-outline"></ion-icon>
+            </button>    
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="row align-items-center py-3 footerLine">
+                <div class="col-12 col-md-6 text-center text-md-start">
+                    <p class="mb-0">© 2022 Geeks. All Rights Reserved.</p>
+                </div>
+                <div class="col-12 col-md-6">
+                    <ul class="list-unstyled d-flex justify-content-center justify-content-md-end gap-4 mb-0 mt-3 mt-md-0">
+                        <li><a href="#">Privacy</a></li>
+                        <li><a href="#">Terms</a></li>
+                        <li><a href="#">Feedback</a></li>
+                        <li><a href="#">Support</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+    <script type="module" src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@8.0.13/dist/ionicons/ionicons.js"></script>
+</body>
+</html>
